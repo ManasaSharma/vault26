@@ -4,7 +4,6 @@ import { copy } from '@/lib/content';
 
 import { useEffect, useState } from 'react';
 import { FiUsers } from 'react-icons/fi';
-import './VisitorCount.scss';
 
 let visitRequest;
 function recordVisit() {

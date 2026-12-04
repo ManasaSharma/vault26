@@ -1,15 +1,14 @@
+import './globals.css';
+import '@/lib/styles/portfolio.scss';
+import { defaultProfile } from '@/lib/content';
 import GalaxyBackground from '@/components/common/GalaxyBackground/GalaxyBackground';
 import CursorGlow from '@/components/common/CursorGlow/CursorGlow';
 import { themeConfig } from '@/config/theme.config';
 import { themeToCssVars } from '@/lib/theme/themeToCssVars';
-import './globals.css';
-import '@/lib/styles/typography.css';
-import '@/lib/styles/design-system.scss';
-import '@/lib/styles/skeleton.scss';
 
 export const metadata = {
-  title: 'Manasa Budamagunta - Software Engineer',
-  description: 'Portfolio of Manasa Budamagunta, Software Engineer at Intuit',
+  title: `${defaultProfile.name} - ${defaultProfile.title}`,
+  description: defaultProfile.bio,
 };
 
 /* Every theme.config.js value as a CSS variable, e.g. --colors-text-muted */

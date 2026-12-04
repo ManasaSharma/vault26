@@ -2,7 +2,6 @@ import { copy } from '@/lib/content';
 import Section from '@/components/common/Section';
 import ExperienceDesktop from './ExperienceDesktop';
 import ExperienceAccordion from './ExperienceAccordion';
-import './ExperienceSection.scss';
 
 export default function ExperienceSection({ experiences = [] }) {
   if (!experiences.length) return null;

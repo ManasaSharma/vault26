@@ -3,13 +3,12 @@
 import { copy } from '@/lib/content';
 
 import { useState } from 'react';
-import { buildContactEmail } from '@/lib/contact';
+import { buildContactEmail, CONTACT_TIMEZONE } from '@/lib/contact';
 import { FiArrowUpRight, FiChevronLeft, FiChevronRight, FiMail } from 'react-icons/fi';
 import Section from '@/components/common/Section';
 import Card from '@/components/common/Card';
-import './GetInTouchSection.scss';
 
-const zone = 'America/Los_Angeles';
+const zone = CONTACT_TIMEZONE;
 function todayInZone() {
   const parts = new Intl.DateTimeFormat('en-US', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
   const get = type => parts.find(part => part.type === type).value;
@@ -58,7 +57,7 @@ export default function GetInTouchSection({ profile }) {
             <p className="ui-eyebrow ui-muted">{copy.contact.dateLabel}</p>
             <div className="contact-month-nav"><h3 aria-live="polite">{monthLabel}</h3><div><button type="button" aria-label={copy.contact.previousMonth} disabled={month.slice(0, 7) <= today.slice(0, 7)} onClick={() => changeMonth(-1)}><FiChevronLeft /></button><button type="button" aria-label={copy.contact.nextMonth} onClick={() => changeMonth(1)}><FiChevronRight /></button></div></div>
             <div className="contact-dates" role="group" aria-label={`${copy.contact.chooseDate} ${monthLabel}`}>
-              {['Su','Mo','Tu','We','Th','Fr','Sa'].map(day => <span className="contact-weekday" key={day} aria-hidden="true">{day}</span>)}
+              {copy.contact.weekdays.map(day => <span className="contact-weekday" key={day} aria-hidden="true">{day}</span>)}
               {Array.from({ length: firstDay }, (_, i) => <span key={`empty-${i}`} />)}
               {Array.from({ length: days }, (_, i) => {
                 const value = `${month.slice(0, 7)}-${String(i + 1).padStart(2, '0')}`;

@@ -2,19 +2,20 @@
   "metadata": {
     "name": "Manasa B.",
     "title": "Software Engineer",
-    "bio": "Software Engineer with 11+ years of experience, specializing in frontend development with React, Angular, and TypeScript. Currently at Intuit, focused on reliable user experiences, frontend performance, and production observability. Previously worked with Fidelity, AT&T, Vanguard, Korn Ferry, Virgin Mobile, and JPMorgan Chase.",
+    "bio": "Software Engineer with 11+ years of experience building scalable web applications for FinTech and SaaS companies using React, TypeScript, JavaScript, and Angular. Experienced in reusable component architecture, REST and GraphQL integration, accessibility, performance optimization, and automated testing. Owns frontend delivery from requirements and implementation through deployment, monitoring, and production support.",
     "location": "Newark, CA",
     "email": "bmanasasharma@outlook.com",
     "status": "OPEN TO WORK",
     "yearsExperience": "11+",
-    "tagline": "Architecting frontend systems, from pixels to pipelines"
+    "tagline": "Architecting frontend systems, from pixels to pipelines",
+    "timezone": "America/Los_Angeles"
   },
   "experiences": [
     {
       "id": "intuit-2024",
       "company": "Intuit",
       "location": "California",
-      "role": "Software Engineer",
+      "role": "Software Engineer II",
       "startDate": "2024-04",
       "endDate": null,
       "description": "Developed reusable React and TypeScript components for customer-facing QuickBooks workflows, supporting responsive layouts, real-time data, feature flags, and customer-specific experiences.",
@@ -265,106 +266,7 @@
       ]
     }
   ],
-  "projects": [
-    {
-      "id": 1,
-      "name": "Live Customer Hub",
-      "description": "Multi-tenant expert network platform connecting small businesses with on-demand accounting and bookkeeping services.",
-      "fullDescription": "A high-performance React SPA serving 100K+ monthly active users with real-time expert availability, video chat integration, appointment booking, and payment processing. Features AI-powered matching algorithm, 99.9% uptime SLA, and zero-regression deployment pipeline.",
-      "link": "https://github.com/intuit/live-customer-hub",
-      "repo": "live-customer-hub",
-      "tech": [
-        "React 18",
-        "TypeScript",
-        "GraphQL",
-        "TailwindCSS",
-        "WebSockets",
-        "Next.js"
-      ],
-      "image": "/images/lch.png",
-      "featured": true,
-      "keyFeatures": [
-        "Real-time expert availability and presence detection",
-        "Video chat and screen sharing with Agora SDK",
-        "Appointment booking and rescheduling workflow",
-        "Marketing suppression and campaign targeting",
-        "Payment processing and invoice generation"
-      ]
-    },
-    {
-      "id": 2,
-      "name": "Contact Expert Widget",
-      "description": "Embeddable React widget for QuickBooks users to discover, book, and connect with on-demand accounting experts.",
-      "fullDescription": "A self-contained web component built with React and TypeScript that integrates seamlessly into QuickBooks interfaces. Handles expert discovery, appointment booking, payment, and video conferencing. Supports multiple themes and is fully accessible (WCAG 2.1 AA).",
-      "link": "https://github.com/intuit/one-intuit-contact-expert",
-      "repo": "one-intuit-contact-expert",
-      "tech": [
-        "React",
-        "TypeScript",
-        "WebComponents",
-        "Webpack",
-        "TailwindCSS"
-      ],
-      "image": "/images/cew.png",
-      "featured": true,
-      "keyFeatures": [
-        "Expert discovery with AI-powered recommendations",
-        "One-click appointment booking",
-        "Integrated video calling and chat",
-        "Multi-tenant support with theme customization",
-        "SSO integration with Intuit IDP"
-      ]
-    },
-    {
-      "id": 3,
-      "name": "Expert Services Bootstrap",
-      "description": "Foundational service architecture, GraphQL schema, and deployment pipeline for expert network features across Intuit products.",
-      "fullDescription": "A comprehensive engineering foundation including GraphQL API design, backend service templates, CI/CD pipelines, monitoring infrastructure, and documentation. Enables rapid development of expert-related features across multiple Intuit product teams.",
-      "link": "https://github.com/intuit/expert-services-bootstrap",
-      "repo": "expert-services-bootstrap",
-      "tech": [
-        "Node.js",
-        "GraphQL",
-        "Kafka",
-        "Docker",
-        "Kubernetes"
-      ],
-      "image": "/images/bootstrap.png",
-      "featured": false,
-      "keyFeatures": [
-        "Production-ready GraphQL API schema",
-        "Service template and scaffolding",
-        "Automated testing and CI/CD pipeline",
-        "Monitoring and observability setup",
-        "Performance benchmarks and optimization guide"
-      ]
-    },
-    {
-      "id": 4,
-      "name": "Portfolio & Blog Platform",
-      "description": "Next.js-based personal portfolio with in-repo database, API routes, and MDX support for technical writing.",
-      "fullDescription": "A modern portfolio website built with Next.js, featuring in-repo JSON data storage, API routes for data fetching, Tailwind CSS styling, and SEO optimization. Includes blog functionality with MDX for interactive technical articles.",
-      "link": "https://github.com/mbudamagunt/vault26",
-      "repo": "vault26",
-      "tech": [
-        "Next.js",
-        "React 18",
-        "TypeScript",
-        "TailwindCSS",
-        "MDX",
-        "Vercel"
-      ],
-      "image": "/images/portfolio.png",
-      "featured": true,
-      "keyFeatures": [
-        "In-repo JSON database with API routes",
-        "Dark mode with custom Tailwind theme",
-        "Rotating 'OPEN TO WORK' SVG badge animation",
-        "Responsive design and mobile optimization",
-        "SEO optimized with metadata and Open Graph"
-      ]
-    }
-  ],
+  "projects": [],
   "skills": [
     {
       "category": "Architecture",
@@ -673,7 +575,7 @@
     },
     {
       "name": "LinkedIn",
-      "url": "https://linkedin.com/in/manasasharma",
+      "url": "https://www.linkedin.com/in/manasa-b-sharma/",
       "icon": "linkedin"
     },
     {
@@ -690,10 +592,6 @@
     {
       "label": "Skills",
       "href": "#skills"
-    },
-    {
-      "label": "The Workshop",
-      "href": "#projects"
     },
     {
       "label": "Experience",
@@ -724,22 +622,22 @@
       {
         "id": "now",
         "label": "NOW",
-        "title": "Software Engineer @ Intuit",
-        "description": "Distributed frontend platform, FCI suppression, and Splunk / Wavefront RUM observability.",
+        "title": "Software Engineer II @ Intuit",
+        "description": "React and TypeScript components for QuickBooks workflows, frontend performance, and production observability.",
         "tone": "active"
       },
       {
         "id": "craft",
         "label": "CORE CRAFT",
-        "title": "React 18+, TypeScript & Angular",
-        "description": "High-agency systems, strict typing from schema to DOM, zero runtime escape hatches.",
+        "title": "React, TypeScript & Angular",
+        "description": "Reusable component architecture, REST and GraphQL integration, accessibility, and automated testing.",
         "tone": "primary"
       },
       {
         "id": "impact",
         "label": "IMPACT RECORD",
-        "title": "350K+ Users · 10x Error Reduction",
-        "description": "Automated FCI error suppression, Playwright E2E suites, and AWS Blue/Green enterprise deploys.",
+        "title": "90% Reduction in Failed Customer Interactions",
+        "description": "Reduced Failed Customer Interactions from 0.76% to 0.076% across customer-facing QuickBooks workflows.",
         "tone": "secondary"
       }
     ]
@@ -827,7 +725,17 @@
       "messagePlaceholder": "Hi Manasa, we’re working on…",
       "direct": "Reach me directly",
       "submit": "Let’s connect",
-      "draftNote": "Opens an email draft for you to review and send. Call times aren’t confirmed bookings."
+      "draftNote": "Opens an email draft for you to review and send. Call times aren’t confirmed bookings.",
+      "weekdays": [
+        "Su",
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr",
+        "Sa"
+      ],
+      "emailGreeting": "Hi Manasa,"
     },
     "actions": {
       "label": "Availability, resume, and booking",
@@ -849,6 +757,31 @@
       "visitor": "visitor",
       "visitors": "visitors",
       "visitorDescription": "Distinct browsers since tracking started. Repeat visits from the same browser are counted once."
+    },
+    "education": {
+      "title": "Education"
+    },
+    "projects": {
+      "label": "The workshop",
+      "title": "Ideas taking shape",
+      "description": "A reusable grid for projects and experiments. Real content comes next.",
+      "preview": "Project preview",
+      "category": "Category / Status",
+      "project": "Project"
     }
-  }
+  },
+  "education": [
+    {
+      "degree": "Master of Science, Computer Science",
+      "institution": "Northwestern Polytechnic University",
+      "location": "California",
+      "year": "2014"
+    },
+    {
+      "degree": "Master of Computer Applications",
+      "institution": "Osmania University",
+      "location": "Hyderabad, India",
+      "year": "2011"
+    }
+  ]
 }

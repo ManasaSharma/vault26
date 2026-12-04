@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect } from 'react';
-import './CursorGlow.scss';
 
 // Paint only on surfaces under the pointer; React does not rerender on mouse movement.
 export default function CursorGlow() {

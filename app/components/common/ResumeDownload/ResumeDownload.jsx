@@ -6,7 +6,6 @@ import { useEffect, useRef } from 'react';
 import { FiArrowUpRight, FiCalendar, FiDownload, FiFileText } from 'react-icons/fi';
 import Card from '@/components/common/Card';
 import AvailabilityBadge from '@/components/common/AvailabilityBadge/AvailabilityBadge';
-import './ResumeDownload.scss';
 
 export default function ResumeDownload() {
   const downloadRef = useRef(null);

@@ -3,7 +3,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { randomUUID } from 'node:crypto';
 
-const source = fs.readFileSync('app/lib/contact.js', 'utf8');
+const content = JSON.parse(fs.readFileSync('public/data.json', 'utf8'));
+const source = fs.readFileSync('app/lib/contact.js', 'utf8').replace(
+  "import { copy, defaultProfile } from './content';",
+  `const copy = ${JSON.stringify(content.siteCopy)}; const defaultProfile = ${JSON.stringify(content.metadata)};`
+);
 const moduleUrl = 'data:text/javascript;base64,' + Buffer.from(source).toString('base64');
 const { validateContact, buildContactEmail } = await import(moduleUrl);
 const route = fs.readFileSync('app/api/contact/route.js', 'utf8').replace("'@/lib/contact'", JSON.stringify(moduleUrl));

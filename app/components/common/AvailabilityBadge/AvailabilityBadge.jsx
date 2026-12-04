@@ -3,7 +3,6 @@
 import { copy } from '@/lib/content';
 
 import { useId } from 'react';
-import './AvailabilityBadge.scss';
 
 export default function AvailabilityBadge({ profile, label }) {
   const circleId = useId();

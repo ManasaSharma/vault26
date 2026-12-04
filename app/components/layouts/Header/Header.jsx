@@ -8,7 +8,6 @@ import { FiMenu, FiX } from 'react-icons/fi';
 import NavPill from './NavPill/NavPill';
 import NavPillLink from './NavPill/NavPillLink/NavPillLink';
 import { useVaultStore } from '@/lib/store/vaultStore';
-import './Header.scss';
 
 export default function Header() {
   const navigation = useVaultStore(state => state.data?.navigation);
@@ -20,7 +19,10 @@ export default function Header() {
   useEffect(() => {
     let frame;
     function update() {
-      const headerBottom = document.querySelector('.header')?.getBoundingClientRect().bottom ?? 0;
+      const header = document.querySelector('.header');
+      const headerBounds = header?.getBoundingClientRect();
+      const headerBottom = headerBounds?.bottom ?? 0;
+      if (headerBounds) document.documentElement.style.setProperty('--measured-header-height', `${headerBounds.height}px`);
       let current = '#hero';
       let largestVisibleArea = 0;
       for (const item of navigation ?? []) {

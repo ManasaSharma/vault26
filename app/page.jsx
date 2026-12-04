@@ -31,7 +31,7 @@ export default function Home() {
       <main id="main-content" className="portfolio-main" tabIndex={-1}>
         {loading && <p className="portfolio-status" role="status">{copy.common.loading}</p>}
         {error && <p className="portfolio-status" role="status">{copy.common.loadError}<button type="button" onClick={fetchData}>{copy.common.retry}</button></p>}
-        <HeroSection profile={data?.metadata} hero={data?.hero} callToAction={data?.callToAction} social={data?.social ?? []} />
+        <HeroSection profile={data?.metadata} hero={data?.hero} education={data?.education ?? []} callToAction={data?.callToAction} social={data?.social ?? []} />
         <TechStackSection dailyDrivers={data?.dailyDrivers ?? []} filters={data?.driverFilters ?? []} />
         {showWorkshop && data?.projects?.length > 0 && (
           <ProjectsSection projects={data.projects} />

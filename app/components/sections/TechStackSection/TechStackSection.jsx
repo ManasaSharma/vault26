@@ -6,7 +6,6 @@ import { useState } from 'react';
 import { FiCode } from 'react-icons/fi';
 import Section from '@/components/common/Section';
 import Card from '@/components/common/Card';
-import './TechStackSection.scss';
 
 const categoryTones = { frontend: 'primary', backend: 'secondary', devops: 'amber', observability: 'status-active' };
 

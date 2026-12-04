@@ -1,4 +1,3 @@
-import './Section.scss';
 
 /** Common section spacing and content width; each section supplies its own content. */
 export default function Section({ id, className = '', children, ...props }) {

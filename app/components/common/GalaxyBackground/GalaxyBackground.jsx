@@ -1,4 +1,3 @@
-import './GalaxyBackground.scss';
 
 // Seeded positions keep server/client markup identical and avoid a repeating tile.
 const stars = Array.from({ length: 76 }, (_, index) => {

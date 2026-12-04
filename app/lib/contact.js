@@ -1,4 +1,6 @@
-export const CONTACT_TIMEZONE = 'America/Los_Angeles';
+import { copy, defaultProfile } from './content';
+
+export const CONTACT_TIMEZONE = defaultProfile.timezone;
 const emailPattern = /^[^\s@<>\r\n]+@[^\s@<>\r\n]+\.[^\s@<>\r\n]+$/;
 export function validateContact(input, now = new Date()) {
   if (!input || typeof input !== 'object' || Array.isArray(input)) return { error: 'Please complete the contact form.' };
@@ -35,7 +37,7 @@ export function buildContactEmail(data) {
   return {
     subject: `Portfolio ${data.date ? 'call request' : 'message'}${data.name || data.company ? ` — ${data.name || data.company}` : ''}`,
     text: [
-      /^(hi|hello|hey|dear)\b/i.test(data.message) ? '' : 'Hi Manasa,',
+      /^(hi|hello|hey|dear)\b/i.test(data.message) ? '' : copy.contact.emailGreeting,
       data.message,
       callDetails,
       ['Thanks and regards,', data.name, data.company, data.email ? `Reply email: ${data.email}` : ''].filter(Boolean).join('\n'),

@@ -245,6 +245,7 @@ export const themeConfig = {
   // Layout and repeated component contracts extracted from abc.html.
   layout: {
     headerHeight: '4rem',
+    sectionPadding: 'clamp(1.25rem, 3dvh, 2rem)',
     sectionSpace: '4rem',
     sectionSpaceMobile: '3rem',
     homeSectionGap: '2.5rem',

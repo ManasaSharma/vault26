@@ -1,6 +1,5 @@
 import Section from '@/components/common/Section';
 import Card from '@/components/common/Card';
-import './SkillsSection.scss';
 
 export default function SkillsSection({ skills = [] }) {
   if (!skills.length) return null;
